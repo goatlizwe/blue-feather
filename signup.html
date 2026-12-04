@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blue Feather - Sign Up</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="landing-page">
+
+
+<div class="welcome-card">
+
+
+<div class="feather-logo">
+🪶
+</div>
+
+
+<h1>
+Create Account
+</h1>
+
+
+<p>
+Join Blue Feather today
+</p>
+
+
+<input 
+type="text" 
+id="username"
+placeholder="Username"
+>
+
+
+<input 
+type="email" 
+id="email"
+placeholder="Email"
+>
+
+
+<input 
+type="password" 
+id="password"
+placeholder="Password"
+>
+
+
+<button onclick="signup()">
+Create Account
+</button>
+
+
+<p class="small-text">
+Already have an account?
+</p>
+
+
+<button class="secondary" onclick="window.location.href='login.html'">
+Login
+</button>
+
+
+</div>
+
+
+</div>
+
+
+<script type="module" src="firebase.js"></script>
+<script src="app.js"></script>
+
+
+</body>
+
+</html>

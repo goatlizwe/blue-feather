@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blue Feather Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<header class="top">
+<h1>🪶 Blue Feather</h1>
+<span>🔔</span>
+</header>
+
+
+<section class="profile-card">
+
+<div class="avatar">
+👤
+</div>
+
+<h2 id="profileName">Blue Feather User</h2>
+
+<p id="userEmail">Loading...</p>
+
+<p class="bio">
+Welcome to Blue Feather 🪶
+</p>
+
+<div id="profileEditor" style="display:none;">
+
+<input id="newName" placeholder="Your name">
+
+<textarea id="newBio" placeholder="Your bio"></textarea>
+
+<button id="saveProfileBtn">
+Save
+</button>
+
+</div>
+
+</section>
+
+
+<section class="home-card">
+
+<h2>Home Feed</h2>
+
+<p>Your Blue Feather journey starts here 🚀</p>
+
+</section>
+
+</div>
+
+
+<!-- Blue Feather Radial Menu -->
+
+<div class="menu-overlay" id="overlay"></div>
+
+<div class="feather-menu" id="menu">
+
+<button onclick="window.location.href='dashboard.html'">🏠</button>
+
+<button onclick="window.location.href='explore.html'">🔍</button>
+
+<button onclick="window.location.href='friends.html'">👥</button>
+
+<button onclick="window.location.href='create-post.html'">➕</button>
+
+<button onclick="window.location.href='messages.html'">💬</button>
+
+<button onclick="window.location.href='profile.html'">👤</button>
+
+</div>
+
+
+<div class="feather-button" id="menuBtn">
+🪶
+</div>
+
+<script type="module" src="dashboard.js"></script>
+
+<script src="menu.js"></script>
+
+</body>
+</html>
