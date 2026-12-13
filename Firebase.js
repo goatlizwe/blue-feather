@@ -33,19 +33,21 @@ window.signup = function () {
 };
 const loginBtn = document.getElementById("loginBtn");
 
-loginBtn.onclick = function() {
+if (loginBtn) {
+    loginBtn.onclick = function() {
 
-    const email = document.getElementById("loginEmail").value;
-    const password = document.getElementById("loginPassword").value;
+        const email = document.getElementById("loginEmail").value;
+        const password = document.getElementById("loginPassword").value;
 
-    signInWithEmailAndPassword(auth, email, password)
-    .then((userCredential) => {
-        alert("Login successful 🪶");
-        window.location.href = "dashboard.html";
-    })
-    .catch((error) => {
-        alert(error.message);
-    });
+        signInWithEmailAndPassword(auth, email, password)
+        .then(() => {
+            alert("Login successful 🪶");
+            window.location.href = "Dashboard.html";
+        })
+        .catch((error) => {
+            alert(error.message);
+        });
 
-};
+    };
+}
 console.log("Firebase Connected 🪶");

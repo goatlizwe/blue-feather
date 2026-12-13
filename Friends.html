@@ -1,44 +1,182 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Friends - Blue Feather</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends | Blue Feather</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="dashboard">
+<div class="friends-layout">
 
-    <h1>👥 Friends</h1>
-<h2>📥 Friend Requests</h2>
+    <!-- TOP NAVIGATION -->
+    <header class="topbar">
 
-<div id="requestsContainer"></div>
+        <div class="brand">
+            <h1>🪶 Blue Feather</h1>
+        </div>
 
-    <input
-        type="text"
-        placeholder="🔍 Search friends..."
-        id="friendSearch"
-    >
+        <div class="top-actions">
+            <button class="notification-btn">🔔</button>
+            <div class="top-avatar">👤</div>
+        </div>
 
-    <h3>Online Friends</h3>
+    </header>
 
-    <div class="friends-slider" id="friendsSlider">
+    <!-- MAIN FRIENDS CONTENT -->
+    <main class="friends-page main-content">
 
-        <!-- Friend circles will appear here -->
+        <!-- PAGE HEADING -->
+        <section class="friends-heading">
+            <h1>Friends</h1>
+            <p>Connect. Share. Discover.</p>
+        </section>
 
-    </div>
+        <!-- SEARCH FRIENDS -->
+        <section class="friends-search">
+            <input
+                type="search"
+                id="friendSearch"
+                placeholder="Search friends by name or username..."
+            >
+        </section>
 
-    <h3>All Friends</h3>
+        <!-- THREE COLUMN LAYOUT -->
+        <div class="friends-columns">
 
-    <div id="friendsList">
+            <!-- LEFT COLUMN -->
+            <aside class="friends-left-column">
 
-    </div>
+                <!-- FRIEND REQUESTS -->
+                <section class="friends-panel requests-panel">
+                    <div class="section-heading">
+                        <h2>Friend Requests</h2>
+                        <a href="friend-requests.html">See all</a>
+                    </div>
+
+                    <div id="requestsContainer">
+                    </div>
+                </section>
+
+                <!-- GROUPS -->
+                <section class="friends-panel groups-panel">
+                    <div class="section-heading">
+                        <h2>Groups</h2>
+                    </div>
+
+                    <div class="panel-placeholder">
+                        <span>👥</span>
+                        <h3>Your Groups</h3>
+                        <p>Connect with friends in groups.</p>
+                        <button type="button">Explore Groups</button>
+                    </div>
+                </section>
+
+                <!-- COMMUNITIES -->
+                <section class="friends-panel communities-panel">
+                    <div class="section-heading">
+                        <h2>Communities</h2>
+                    </div>
+
+                    <div class="panel-placeholder">
+                        <span>🌐</span>
+                        <h3>Find Communities</h3>
+                        <p>Discover people who share your interests.</p>
+                        <button type="button">Explore Communities</button>
+                    </div>
+                </section>
+
+            </aside>
+
+            <!-- CENTRE COLUMN -->
+            <section class="friends-centre-column">
+
+                <section class="friends-panel available-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Available Friends</h2>
+                            <p>Connect with your people.</p>
+                        </div>
+
+                        <span id="friendsCount">0 Friends</span>
+                    </div>
+
+                    <!-- QUICK CONNECTIONS -->
+                    <div id="friendsSlider" class="friends-slider">
+                    </div>
+
+                    <!-- FRIEND LIST -->
+                    <div id="friendsList" class="friends-grid">
+                    </div>
+
+                </section>
+
+            </section>
+
+            <!-- RIGHT COLUMN -->
+            <aside class="friends-right-column">
+
+                <!-- ADD FRIENDS -->
+                <section class="friends-panel add-friends-panel">
+                    <div class="section-heading">
+                        <h2>Add Friends</h2>
+                    </div>
+
+                    <div class="panel-placeholder">
+                        <span>➕</span>
+                        <h3>Grow Your Network</h3>
+                        <p>Find new people and build connections.</p>
+                        <button
+                            type="button"
+                            onclick="window.location.href='explore.html'">
+                            Find Friends
+                        </button>
+                    </div>
+                </section>
+
+                <!-- SUGGESTED FRIENDS -->
+                <section class="friends-panel suggested-panel">
+                    <div class="section-heading">
+                        <h2>Suggested Friends</h2>
+                        <a href="explore.html">See all</a>
+                    </div>
+
+                    <div id="suggestedFriends">
+                        <p class="suggestions-placeholder">
+                            People you may know will appear here.
+                        </p>
+                    </div>
+                </section>
+
+            </aside>
+
+        </div>
+
+    </main>
 
 </div>
 
+<!-- CIRCULAR FEATHER NAVIGATION -->
+<div class="menu-overlay" id="overlay"></div>
+
+<div class="feather-menu" id="menu">
+    <button onclick="window.location.href='Dashboard.html'">🏠</button>
+    <button onclick="window.location.href='explore.html'">🔍</button>
+    <button onclick="window.location.href='Friends.html'">👥</button>
+    <button onclick="window.location.href='Create-post.html'">➕</button>
+    <button onclick="window.location.href='chat.html'">💬</button>
+    <button onclick="window.location.href='profile.html'">👤</button>
+</div>
+
+<button class="feather-button" id="menuBtn" type="button">🪶</button>
+
 <script type="module" src="friends.js"></script>
+<script src="menu.js"></script>
 
 </body>
 </html>

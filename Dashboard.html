@@ -1,92 +1,235 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Blue Feather Dashboard</title>
-
+<title>Blue Feather | Dashboard</title>
 <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="dashboard">
+<div class="dashboard-layout">
 
-<header class="top">
-<h1>🪶 Blue Feather</h1>
-<span>🔔</span>
-</header>
+    <header class="topbar">
+        <div class="brand">
+            <h1>🪶 Blue Feather</h1>
+        </div>
+
+        <div class="search-box">
+            <input type="search" placeholder="Search Blue Feather...">
+        </div>
+
+        <div class="top-actions">
+            <button class="notification-btn">🔔</button>
+            <div class="top-avatar">👤</div>
+        </div>
+    </header>
 
 
-<section class="profile-card">
+    <aside class="sidebar">
+        <h3>MENU</h3>
 
-<div class="avatar">
-👤
+        <nav class="sidebar-nav">
+            <a href="Dashboard.html" class="active">🏠 Home</a>
+            <a href="explore.html">🔍 Explore</a>
+            <a href="Friends.html">👥 Friends</a>
+            <a href="chat.html">💬 Messages</a>
+            <a href="profile.html">👤 My Profile</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Connect. Share. Discover.</p>
+            <span>Blue Feather © 2026</span>
+        </div>
+    </aside>
+
+
+    <main class="main-content">
+
+        <section class="welcome-section">
+            <h2>Welcome back, <span id="profileName">Blue Feather User</span>!</h2>
+            <p>Discover what's happening in your community.</p>
+        </section>
+
+
+        <section class="create-post-card">
+            <div class="create-post-top">
+                <div class="post-avatar">👤</div>
+
+                <input
+                    type="text"
+                    placeholder="What's on your mind?"
+                    readonly
+                    onclick="window.location.href='Create-post.html'"
+                >
+            </div>
+
+            <div class="create-post-actions">
+                <span>📷 Photo</span>
+                <span>🎥 Video</span>
+
+                <button onclick="window.location.href='Create-post.html'">
+                    + Create Post
+                </button>
+            </div>
+        </section>
+
+
+        <!-- HOME FEED -->
+        <section class="feed-section">
+
+            <div class="section-heading">
+                <h2>Home Feed</h2>
+                <span>Latest updates</span>
+            </div>
+
+
+            <article class="post-card">
+
+                <div class="post-header">
+                    <div class="post-avatar">👤</div>
+
+                    <div>
+                        <h3>Blue Feather Community</h3>
+                        <p>Just now · 🌍 Public</p>
+                    </div>
+
+                    <button class="post-menu">•••</button>
+                </div>
+
+                <div class="post-text">
+                    Welcome to Blue Feather! 🪶
+
+                    A place to connect with people, share ideas
+                    and discover new opportunities.
+
+                    Connect. Share. Discover.
+                </div>
+
+                <div class="post-media">
+                    <span>🪶</span>
+                    <h3>BLUE FEATHER</h3>
+                    <p>Connect. Share. Discover.</p>
+                </div>
+
+                <div class="post-stats">
+                    <span>👍 0 Likes</span>
+                    <span>0 Comments</span>
+                </div>
+
+                <div class="post-actions">
+                    <button>👍 Like</button>
+                    <button>💬 Comment</button>
+                    <button>↗ Share</button>
+                </div>
+
+            </article>
+
+
+            <article class="post-card">
+
+                <div class="post-header">
+                    <div class="post-avatar">👤</div>
+
+                    <div>
+                        <h3>Blue Feather Updates</h3>
+                        <p>1 hour ago · 🌍 Public</p>
+                    </div>
+
+                    <button class="post-menu">•••</button>
+                </div>
+
+                <div class="post-text">
+                    Something exciting is coming to Blue Feather.
+
+                    Stay connected and be part of the journey! 🚀
+                </div>
+
+                <div class="post-stats">
+                    <span>👍 0 Likes</span>
+                    <span>0 Comments</span>
+                </div>
+
+                <div class="post-actions">
+                    <button>👍 Like</button>
+                    <button>💬 Comment</button>
+                    <button>↗ Share</button>
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <aside class="right-sidebar">
+
+        <section class="profile-card">
+            <div class="profile-cover"></div>
+
+            <div class="profile-avatar">👤</div>
+
+            <h3 id="profileNameCard">Blue Feather User</h3>
+
+            <p id="userEmail">Loading...</p>
+
+            <p class="bio">Welcome to Blue Feather 🪶</p>
+
+            <div id="profileEditor" style="display:none;">
+                <input id="newName" placeholder="Your name">
+                <textarea id="newBio" placeholder="Your bio"></textarea>
+                <button id="saveProfileBtn">Save</button>
+            </div>
+
+            <a href="profile.html" class="view-profile">View Profile</a>
+        </section>
+
+
+        <section class="suggestions-card">
+            <h3>People you may know</h3>
+
+            <div class="suggestion-item">
+                <div class="suggestion-avatar">👤</div>
+                <div>
+                    <strong>Discover people</strong>
+                    <p>Find new connections</p>
+                </div>
+            </div>
+
+            <a href="Friends.html" class="see-more">Explore Friends →</a>
+        </section>
+
+
+        <section class="discover-card">
+            <h3>Discover</h3>
+            <p>Explore new communities and conversations.</p>
+            <a href="explore.html">Explore Blue Feather →</a>
+        </section>
+
+    </aside>
+
 </div>
 
-<h2 id="profileName">Blue Feather User</h2>
 
-<p id="userEmail">Loading...</p>
-
-<p class="bio">
-Welcome to Blue Feather 🪶
-</p>
-
-<div id="profileEditor" style="display:none;">
-
-<input id="newName" placeholder="Your name">
-
-<textarea id="newBio" placeholder="Your bio"></textarea>
-
-<button id="saveProfileBtn">
-Save
-</button>
-
-</div>
-
-</section>
-
-
-<section class="home-card">
-
-<h2>Home Feed</h2>
-
-<p>Your Blue Feather journey starts here 🚀</p>
-
-</section>
-
-</div>
-
-
-<!-- Blue Feather Radial Menu -->
-
+<!-- FLOATING FEATHER MENU -->
 <div class="menu-overlay" id="overlay"></div>
 
 <div class="feather-menu" id="menu">
-
-<button onclick="window.location.href='dashboard.html'">🏠</button>
-
-<button onclick="window.location.href='explore.html'">🔍</button>
-
-<button onclick="window.location.href='friends.html'">👥</button>
-
-<button onclick="window.location.href='create-post.html'">➕</button>
-
-<button onclick="window.location.href='messages.html'">💬</button>
-
-<button onclick="window.location.href='profile.html'">👤</button>
-
+    <button onclick="window.location.href='Dashboard.html'">🏠</button>
+    <button onclick="window.location.href='explore.html'">🔍</button>
+    <button onclick="window.location.href='Friends.html'">👥</button>
+    <button onclick="window.location.href='Create-post.html'">➕</button>
+    <button onclick="window.location.href='chat.html'">💬</button>
+    <button onclick="window.location.href='profile.html'">👤</button>
 </div>
 
+<div class="feather-button" id="menuBtn">🪶</div>
 
-<div class="feather-button" id="menuBtn">
-🪶
-</div>
-
-<script type="module" src="dashboard.js"></script>
-
+<script type="module" src="Dashboard.js"></script>
 <script src="menu.js"></script>
 
 </body>

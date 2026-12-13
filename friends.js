@@ -62,7 +62,13 @@ const requestsQuery = query(
 
 
 const requestSnap = await getDocs(requestsQuery);
-
+if(requestSnap.empty){
+    requestsContainer.innerHTML = `
+        <p class="empty-message">
+            No new friend requests 🪶
+        </p>
+    `;
+}
 
 
 for(const requestDoc of requestSnap.docs){
