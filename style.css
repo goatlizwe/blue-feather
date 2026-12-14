@@ -1302,3 +1302,293 @@ textarea {
         padding: 25px;
     }
 }
+
+/* =====================================================
+   BLUE FEATHER — BLUE GLASS EDITION
+===================================================== */
+
+:root {
+    --midnight: #041629;
+    --deep-navy: #082644;
+    --navy-panel: rgba(5, 28, 52, 0.92);
+
+    --glass: rgba(35, 100, 160, 0.12);
+    --glass-strong: rgba(35, 115, 190, 0.20);
+    --glass-border: rgba(120, 185, 245, 0.20);
+
+    --electric-blue: #398BFF;
+    --ice-blue: #A9D5FF;
+
+    --primary-text: #F7FBFF;
+    --muted-text: #B8D0E8;
+
+    --success: #42D6A4;
+    --danger: #FF788D;
+
+    --radius: 20px;
+    --transition: 0.3s ease;
+}
+body {
+    background:
+        radial-gradient(ellipse at 12% 12%, rgba(92, 174, 255, 0.38), transparent 42%),
+        radial-gradient(ellipse at 88% 82%, rgba(35, 119, 211, 0.36), transparent 42%),
+        linear-gradient(135deg, #174B7C 0%, #236BA8 48%, #123B67 100%);
+    color: var(--primary-text);
+}
+
+/* LANDING, LOGIN AND SIGNUP */
+
+.welcome-card,
+.card {
+    background: rgba(226, 243, 255, 0.19);
+    border: 1px solid rgba(230, 246, 255, 0.42);
+    box-shadow: 0 22px 65px rgba(5, 35, 70, 0.24);
+    backdrop-filter: blur(28px);
+    -webkit-backdrop-filter: blur(28px);
+}
+
+.welcome-card h1,
+.card h1 {
+    color: #FFFFFF;
+}
+
+.welcome-card p,
+.card p {
+    color: #D9EEFF;
+}
+
+.welcome-card input,
+.card input {
+    width: 100%;
+    margin: 9px 0;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(230, 246, 255, 0.38);
+    background: rgba(12, 59, 102, 0.28);
+    color: #FFFFFF;
+}
+
+.welcome-card input::placeholder,
+.card input::placeholder {
+    color: #D5EAFE;
+}
+
+.welcome-card input:focus,
+.card input:focus {
+    border-color: #A9D8FF;
+    box-shadow: 0 0 0 3px rgba(57, 139, 255, 0.22);
+}
+
+.welcome-card button,
+.card button {
+    background: linear-gradient(135deg, #FFFFFF, #D8EDFF);
+    color: #17558E;
+    font-weight: 700;
+    box-shadow: 0 8px 24px rgba(4, 40, 78, 0.18);
+}
+
+.welcome-card button:hover,
+.card button:hover {
+    background: #FFFFFF;
+    box-shadow: 0 10px 28px rgba(4, 40, 78, 0.25);
+}
+
+.welcome-card .secondary,
+.card .secondary,
+.secondary {
+    background: rgba(20, 81, 133, 0.34) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(225, 243, 255, 0.42) !important;
+}
+
+.glow {
+    background: #78C5FF;
+    opacity: 0.42;
+}
+
+/* GLASS PANELS */
+
+.glass-panel,
+.topbar,
+.sidebar,
+.create-post-card,
+.empty-feed,
+.profile-card,
+.suggestions-card,
+.discover-card,
+.post-card,
+.friends-panel,
+.friends-layout .topbar {
+    background: rgba(221, 241, 255, 0.15);
+    border-color: rgba(225, 243, 255, 0.30);
+    box-shadow: 0 15px 45px rgba(5, 35, 70, 0.16);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+}
+
+/* NAVIGATION */
+
+.brand h1,
+.notification-btn,
+.sidebar-nav a,
+.post-actions button {
+    color: #FFFFFF;
+}
+
+.sidebar h3,
+.see-more,
+.discover-card a,
+.friends-panel .section-heading a {
+    color: #D5ECFF;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+    background: linear-gradient(135deg, #398BFF, #65B5FF);
+    color: #FFFFFF;
+    box-shadow: 0 5px 25px rgba(10, 73, 145, 0.28);
+}
+
+/* INPUTS */
+
+.search-box input,
+.create-post-top input,
+.friends-search input,
+#profileEditor input,
+#profileEditor textarea {
+    background: rgba(15, 65, 108, 0.25);
+    border: 1px solid rgba(225, 243, 255, 0.32);
+    color: #FFFFFF;
+}
+
+.search-box input::placeholder,
+.create-post-top input::placeholder,
+.friends-search input::placeholder {
+    color: #D5EAFE;
+}
+
+.search-box input:focus,
+.friends-search input:focus {
+    border-color: #8BCBFF;
+    box-shadow: 0 0 0 3px rgba(57, 139, 255, 0.20);
+}
+
+/* ACCENT BUTTONS */
+
+.create-post-actions button,
+#profileEditor button,
+#requestsContainer .acceptBtn,
+.friends-layout #friendsList .profile-card button {
+    background: #398BFF;
+    color: #FFFFFF;
+}
+
+.view-profile,
+.panel-placeholder button,
+.available-panel > .section-heading > span {
+    background: rgba(57, 139, 255, 0.22);
+    border-color: rgba(160, 211, 255, 0.32);
+    color: #E7F5FF;
+}
+
+/* PROFILE */
+
+.profile-cover {
+    background: linear-gradient(120deg, #398BFF, #69B9FF, #2466AD);
+}
+
+.profile-avatar {
+    border-color: #2B75B8;
+}
+
+/* FRIENDS PAGE */
+
+.friends-layout {
+    background:
+        radial-gradient(ellipse at 15% 5%, rgba(112, 190, 255, 0.25), transparent 40%),
+        radial-gradient(ellipse at 90% 90%, rgba(57, 139, 255, 0.22), transparent 40%),
+        linear-gradient(135deg, #174B7C 0%, #236BA8 48%, #123B67 100%);
+}
+
+.friends-layout .friend-avatar,
+.top-avatar,
+.profile-avatar,
+.post-avatar,
+.suggestion-avatar {
+    background: linear-gradient(135deg, #398BFF, #79C5FF);
+}
+
+.requests-panel,
+.add-friends-panel {
+    background: linear-gradient(
+        145deg,
+        rgba(75, 151, 216, 0.28),
+        rgba(18, 68, 111, 0.46)
+    );
+}
+
+/* FEATHER MENU */
+
+.feather-button {
+    background: rgba(37, 111, 177, 0.78);
+    border-color: rgba(205, 235, 255, 0.48);
+    box-shadow: 0 0 30px rgba(57, 139, 255, 0.42);
+}
+
+.menu-overlay {
+    background: rgba(7, 37, 68, 0.48);
+}
+
+.feather-menu {
+    background: rgba(22, 76, 122, 0.94) !important;
+    border-color: rgba(205, 235, 255, 0.35);
+    box-shadow: 0 0 50px rgba(15, 75, 135, 0.32);
+}
+
+.feather-menu button {
+    background: rgba(225, 243, 255, 0.16);
+    border-color: rgba(225, 243, 255, 0.30);
+    color: #FFFFFF;
+}
+
+.feather-menu button:hover {
+    background: #398BFF;
+}
+
+/* TEXT CONTRAST */
+
+.create-post-actions span,
+.post-header p,
+.profile-card p,
+.profile-card .bio,
+.suggestion-item p,
+.discover-card p,
+.empty-feed p,
+.friends-heading p,
+.friends-panel .section-heading p,
+.friends-panel .section-heading span,
+.empty-message,
+.panel-placeholder p,
+.suggestions-placeholder,
+.friends-layout .friend-circle {
+    color: #D6EAFB;
+}
+
+.post-actions button {
+    background: rgba(225, 243, 255, 0.15);
+}
+
+#requestsContainer .profile-card,
+.friends-layout #friendsList .profile-card {
+    background: rgba(225, 243, 255, 0.13);
+    border-color: rgba(225, 243, 255, 0.25);
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .sidebar {
+        background: rgba(221, 241, 255, 0.15);
+        border-color: rgba(225, 243, 255, 0.30);
+    }
+}
